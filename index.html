@@ -176,21 +176,33 @@
         <div class="project-grid">
           <p class="project-carousel-status" aria-live="polite" aria-atomic="true"></p>
           <article class="project-card project-card-high-velocity" id="project-card-high-velocity" data-project>
-            <button class="project-summary" type="button" aria-expanded="false" aria-controls="project-high-velocity">
+            <div class="project-summary-layout">
               <div class="project-preview preview-storefront" aria-hidden="true">
                 <div class="storefront-preview">
                   <span class="storefront-sidebar">COLLECTION</span>
                   <div class="storefront-products"><i></i><i></i><i></i></div>
                   <span class="storefront-cart">BAG</span>
                 </div>
+                <div class="project-live-preview" aria-hidden="true">
+                  <div class="project-live-preview-bar"><span>LIVE PREVIEW</span><span>HIGH VELOCITY</span></div>
+                  <iframe
+                    title="High Velocity live site preview"
+                    data-preview-src="https://high-velocity.onrender.com/"
+                    loading="lazy"
+                    sandbox="allow-scripts allow-same-origin allow-forms"
+                    referrerpolicy="no-referrer"
+                    tabindex="-1"></iframe>
+                </div>
               </div>
-              <div class="project-title-row">
-                <h4>High Velocity</h4>
-                <div class="tags"><span>React</span><span>Storefront</span><span>Full-stack</span></div>
-              </div>
-              <p class="project-pitch">A responsive storefront demo with an editorial product catalog, guest account, and session-based cart.</p>
-              <span class="expand-hint">View details</span>
-            </button>
+              <button class="project-summary" type="button" aria-expanded="false" aria-controls="project-high-velocity">
+                <span class="project-title-row">
+                  <span class="project-title" role="heading" aria-level="4">High Velocity</span>
+                  <span class="tags"><span>React</span><span>Storefront</span><span>Full-stack</span></span>
+                </span>
+                <span class="project-pitch">A responsive storefront demo with an editorial product catalog, guest account, and session-based cart.</span>
+                <span class="expand-hint">View details</span>
+              </button>
+            </div>
             <div class="project-actions">
               <a class="project-explore" href="https://high-velocity.onrender.com/" target="_blank" rel="noreferrer">Live demo</a>
             </div>
@@ -207,7 +219,7 @@
           </article>
 
           <article class="project-card" id="project-card-clinical-booking" data-project>
-            <button class="project-summary" type="button" aria-expanded="false" aria-controls="project-booking">
+            <div class="project-summary-layout">
               <div class="project-preview preview-booking" aria-hidden="true">
                 <div class="booking-preview-window">
                   <div class="booking-preview-heading"><span>Choose a time</span><span>SELECT A DATE</span></div>
@@ -215,16 +227,27 @@
                   <div class="booking-row"><span>10:30</span><i></i><span>Reserved</span></div>
                   <div class="booking-row"><span>13:00</span><i></i><span>Available</span></div>
                 </div>
+                <div class="project-live-preview" aria-hidden="true">
+                  <div class="project-live-preview-bar"><span>LIVE PREVIEW</span><span>AURELIA CLINIC</span></div>
+                  <iframe
+                    title="Clinical Booking System live site preview"
+                    data-preview-src="https://aurelia-clinic-appointment-system.onrender.com/"
+                    loading="lazy"
+                    sandbox="allow-scripts allow-same-origin allow-forms"
+                    referrerpolicy="no-referrer"
+                    tabindex="-1"></iframe>
+                </div>
               </div>
-              <div class="project-title-row">
-                <h4>Clinical Booking System</h4>
-                <div class="tags"><span>Web</span><span>UI</span></div>
-              </div>
-              <p class="project-pitch">A booking-oriented web prototype that makes appointment discovery, time-slot selection, and confirmation easy to follow.</p>
-              <span class="expand-hint">View details</span>
-            </button>
+              <button class="project-summary" type="button" aria-expanded="false" aria-controls="project-booking">
+                <span class="project-title-row">
+                  <span class="project-title" role="heading" aria-level="4">Clinical Booking System</span>
+                  <span class="tags"><span>Web</span><span>UI</span></span>
+                </span>
+                <span class="project-pitch">A booking-oriented web prototype that makes appointment discovery, time-slot selection, and confirmation easy to follow.</span>
+                <span class="expand-hint">View details</span>
+              </button>
+            </div>
             <div class="project-actions">
-              <a class="project-explore" href="project-clinical-booking.html">Project details</a>
               <a class="project-explore" href="https://aurelia-clinic-appointment-system.onrender.com/" target="_blank" rel="noreferrer">Live demo</a>
             </div>
             <nav class="project-sequence" aria-label="Browse software projects">

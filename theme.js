@@ -246,7 +246,7 @@
         label: "SOFTWARE", title: "Interface + logic",
         description: "Connects interaction design with practical application workflows in the clinical booking prototype.",
         skills: "Responsive UI · JavaScript · Interface design",
-        project: "Clinical Booking System", href: "project-clinical-booking.html"
+        project: "Clinical Booking System", href: "index.html#project-card-clinical-booking"
       },
       iot: {
         label: "IoT", title: "Connected input",
@@ -468,10 +468,21 @@
     document.querySelectorAll("[data-project]").forEach((card) => {
       const trigger = card.querySelector(".project-summary");
       const details = card.querySelector(".project-details");
+      const previewSurface = card.querySelector(".project-preview");
+      const previewFrame = card.querySelector(".project-live-preview iframe[data-preview-src]");
+      const loadPreview = () => {
+        if (!previewFrame || previewFrame.hasAttribute("src")) return;
+        previewFrame.src = previewFrame.dataset.previewSrc;
+        previewFrame.removeAttribute("data-preview-src");
+      };
       const resetPointerState = () => {
         card.style.removeProperty("--pointer-x");
         card.style.removeProperty("--pointer-y");
       };
+      if (previewFrame) {
+        previewSurface.addEventListener("pointerenter", loadPreview, { once: true });
+        trigger.addEventListener("focus", loadPreview, { once: true });
+      }
       if (!reducedMotion) {
         card.addEventListener("pointermove", (event) => {
           if (event.pointerType !== "mouse") return;
@@ -527,7 +538,7 @@
         card.setAttribute("aria-hidden", String(!active));
       };
       const announceCard = (index) => {
-        const title = cards[index].querySelector(".project-title-row h4").textContent.trim();
+        const title = cards[index].querySelector(".project-title-row h4, .project-title").textContent.trim();
         status.textContent = `Project ${index + 1} of ${cards.length}: ${title}`;
       };
 
