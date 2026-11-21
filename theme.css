@@ -480,6 +480,27 @@ html.dark .theme-icon::before { content: "☾"; }
   box-shadow: 0 0 0 22px color-mix(in srgb, var(--project-glow) 3%, transparent), 0 0 0 44px color-mix(in srgb, var(--project-glow) 2%, transparent);
   pointer-events: none;
 }
+.project-preview.preview-sentry2 { align-items: stretch; justify-content: center; padding: 18px; }
+.sentry2-preview-panel {
+  display: flex; align-items: center; gap: 18px; width: min(100%, 430px); margin: auto;
+  padding: 20px; border: 1px solid color-mix(in srgb, var(--project-glow) 34%, var(--line));
+  border-radius: 12px; background: color-mix(in srgb, var(--surface) 84%, transparent);
+}
+.sentry2-preview-mark {
+  display: grid; flex: 0 0 64px; place-items: center; width: 64px; aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb, var(--project-glow) 42%, var(--line));
+  border-radius: 12px; color: var(--project-glow); font: 20px "JetBrains Mono", monospace;
+}
+.sentry2-preview-label { display: grid; gap: 5px; }
+.sentry2-preview-label strong { color: var(--ink); font-size: 15px; letter-spacing: .12em; }
+.sentry2-preview-label small { color: var(--muted); font: 9px "JetBrains Mono", monospace; letter-spacing: .1em; }
+.project-demo-figure { max-width: 960px; margin: 0; }
+.project-demo-video {
+  display: block; width: 100%; max-height: 72vh; aspect-ratio: 16 / 9;
+  border: 1px solid var(--line); border-radius: var(--radius);
+  background: #10131a; object-fit: contain;
+}
+.project-demo-figure figcaption { margin-top: 12px; color: var(--muted); font: 12px "JetBrains Mono", monospace; }
 .project-card:is(:hover, :focus-within) .project-preview {
   background: radial-gradient(ellipse at 82% 18%, color-mix(in srgb, var(--project-glow) 18%, transparent), transparent 52%), var(--paper);
   color: var(--ink);

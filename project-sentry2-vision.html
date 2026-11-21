@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sentry2 Vision project and recorded demonstration by Sebastian Lucas Tagalog.">
+  <meta name="theme-color" content="#F2F3F5">
+  <link rel="icon" type="image/png" href="assets/S%20stussy%20inspired.png?v=20260924">
+  <title>Sentry2 Vision | Sebastian Lucas Tagalog</title>
+  <link rel="stylesheet" href="theme.css">
+  <script src="theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="index.html#top" aria-label="Sebastian Lucas Tagalog home">SEB LUCAS</a>
+      <div class="nav-links">
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="resume-button" href="resume.html" aria-label="View résumé PDF">Resume <span aria-hidden="true">↗</span></a>
+        <button class="icon-button" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><span class="theme-icon" aria-hidden="true"></span></button>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="project-detail-hero">
+      <div class="container">
+        <a class="project-back-link" href="index.html#project-card-sentry2-vision"><span aria-hidden="true">←</span> Back to projects</a>
+        <p class="eyebrow">Project file / 04</p>
+        <h1>Sentry2 Vision</h1>
+        <p class="project-detail-lead">An automated product quality checker that uses the Sentry2 Vision Sensor and integrated AI to identify product defects.</p>
+        <div class="project-detail-meta"><span>Quality assurance</span><span>Computer vision</span><span>ESP32</span></div>
+      </div>
+    </section>
+    <section class="project-detail-block">
+      <div class="container project-detail-layout">
+        <div class="project-detail-copy">
+          <h2>Automated product quality assurance</h2>
+          <p>Manually checking different products for defects takes labor. Sentry2 Vision automates the inspection using a vision sensor with integrated AI.</p>
+          <p>The system reports an inspection verdict and product name on two separate LCD displays, with speakers providing audio output.</p>
+        </div>
+        <dl class="project-detail-aside">
+          <div><dt>Role</dt><dd>Software development and defect-sample collection</dd></div>
+          <div><dt>Core equipment</dt><dd>Sentry2 Vision Sensor</dd></div>
+          <div><dt>Controller</dt><dd>ESP32 microcontroller</dd></div>
+          <div><dt>Outputs</dt><dd>Inspection verdict, product name, and audio</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="project-detail-block">
+      <div class="container">
+        <h2>Engineering breakdown</h2>
+        <dl class="project-detail-list">
+          <div><dt>Problem</dt><dd>Checking different products for defects by hand requires manual effort for product quality assurance.</dd></div>
+          <div><dt>Approach</dt><dd>The Sentry2 Vision Sensor uses integrated AI to inspect products for defects. The system uses an ESP32 microcontroller, two LCD displays, and speakers. One display shows “GOOD” or “REJECT,” while the other shows the product name.</dd></div>
+          <div><dt>Engineering focus</dt><dd>The Sentry2 Vision Sensor is the central inspection tool. My contribution focused on the software and collecting defect samples to feed the integrated AI.</dd></div>
+          <div><dt>Result</dt><dd>A fully automatic Sentry2 Vision Sensor product quality checker with a GOOD/REJECT verdict, product name, and audio output.</dd></div>
+        </dl>
+      </div>
+    </section>
+    <section class="project-detail-block" aria-labelledby="sentry2-demo-title">
+      <div class="container">
+        <h2 id="sentry2-demo-title">Project demonstration</h2>
+        <figure class="project-demo-figure">
+          <video class="project-demo-video" controls preload="none" playsinline aria-label="Sentry2 Vision project demonstration">
+            <source src="assets/Sentry2%20Vision%20Demo.mp4" type="video/mp4">
+            Your browser does not support the video element.
+          </video>
+          <figcaption>Sentry2 Vision Demo</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="footer container"><span>© 2026 Sebastian Lucas.</span><a href="index.html#projects">Back to projects ↑</a></footer>
+</body>
+</html>
